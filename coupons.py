@@ -10,7 +10,7 @@ def apply_coupon(amount, coupon):
 
 
 def shipping_for(amount):
-    """Free shipping for orders of $50 or more; otherwise a flat $5."""
+    """Free shipping for orders over $50; otherwise a flat $5."""
     if amount > FREE_SHIPPING_THRESHOLD:
         return 0.0
     return FLAT_SHIPPING
