@@ -1,0 +1,9 @@
+import coupons
+
+
+def test_apply_coupon():
+    assert coupons.apply_coupon(30.0, 5.0) == 25.0
+
+
+def test_shipping_charged_below_threshold():
+    assert coupons.shipping_for(20.0) == 5.0
