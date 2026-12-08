@@ -6,7 +6,7 @@ FLAT_SHIPPING = 5.0
 
 def apply_coupon(amount, coupon):
     """Subtract a fixed-dollar coupon from the amount, never dropping below zero."""
-    return amount - coupon
+    return max(0.0, amount - coupon)
 
 
 def shipping_for(amount):
