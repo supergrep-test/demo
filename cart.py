@@ -16,3 +16,8 @@ def apply_discount(amount, percent):
 def total(items, percent=0):
     """Cart total after an optional percentage discount."""
     return apply_discount(subtotal(items), percent)
+
+
+def item_count(items):
+    """Total number of units in the cart (sum of quantities)."""
+    return sum(item["qty"] for item in items)
