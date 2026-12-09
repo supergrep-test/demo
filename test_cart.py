@@ -13,3 +13,8 @@ def test_apply_discount():
 def test_total_with_discount():
     items = [{"price": 20.0, "qty": 3}]
     assert cart.total(items, 25) == 45.0
+
+
+def test_total_with_shipping():
+    items = [{"price": 20.0, "qty": 3}]
+    assert cart.total(items, 25, shipping=4.99) == 49.99

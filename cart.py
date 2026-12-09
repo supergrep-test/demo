@@ -13,6 +13,7 @@ def apply_discount(amount, percent):
     return amount * (1 - percent / 100)
 
 
-def total(items, percent=0):
-    """Cart total after an optional percentage discount."""
-    return apply_discount(subtotal(items), percent)
+def total(items, percent=0, shipping=0.0):
+    """Cart total: discounted subtotal plus shipping, rounded to cents."""
+    discounted = apply_discount(subtotal(items), percent)
+    return round(discounted + shipping, 2)
