@@ -13,3 +13,8 @@ def test_apply_discount():
 def test_total_with_discount():
     items = [{"price": 20.0, "qty": 3}]
     assert cart.total(items, 25) == 45.0
+
+
+def test_is_empty():
+    assert cart.is_empty([]) is True
+    assert cart.is_empty([{"price": 1.0, "qty": 1}]) is False
