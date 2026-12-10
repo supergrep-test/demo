@@ -1,0 +1,1 @@
+smoke test for greet-on-open after relay redeploy
