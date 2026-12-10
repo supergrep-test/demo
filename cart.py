@@ -16,3 +16,8 @@ def apply_discount(amount, percent):
 def total(items, percent=0):
     """Cart total after an optional percentage discount."""
     return apply_discount(subtotal(items), percent)
+
+
+def average_price(items):
+    """Average unit price across the items in the cart."""
+    return sum(item["price"] for item in items) / len(items)
