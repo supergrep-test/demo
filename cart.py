@@ -16,3 +16,8 @@ def apply_discount(amount, percent):
 def total(items, percent=0):
     """Cart total after an optional percentage discount."""
     return apply_discount(subtotal(items), percent)
+
+
+def heaviest_item(items):
+    """Return the item with the highest price * qty line total."""
+    return max(items, key=lambda item: item["price"] * item["qty"])
